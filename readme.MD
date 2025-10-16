@@ -1,0 +1,1 @@
+Many of these exercises I was able to successfully complete. Some of them I struggled with, as I don't fully understand the read/write functions, nor do I understand what word list I should have been using. Nevertheless, the instructor's solutions were almost always better than my own. I have to code things in a more roundabout way to achieve the same/intended result.
